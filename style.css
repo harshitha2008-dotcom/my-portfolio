@@ -1,0 +1,274 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8faff;
+    color: #26344a;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    background-color: #ffffff;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #173b70;
+    font-size: 27px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #26344a;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2585d8;
+}
+
+/* Home */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 12%;
+    background: linear-gradient(120deg, #eaf3ff, #ffffff);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome,
+.subtitle {
+    color: #2585d8;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #173b70;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #2585d8;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero-content > p:not(.welcome) {
+    color: #66758b;
+    margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #2585d8;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #173b70;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+.section {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #173b70;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: auto;
+    color: #66758b;
+}
+
+/* Education */
+.education-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-left: 5px solid #2585d8;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    text-align: left;
+}
+
+.education-card h3 {
+    color: #173b70;
+    margin-bottom: 10px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: white;
+    color: #173b70;
+    padding: 18px 30px;
+    border-radius: 8px;
+    min-width: 130px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border-bottom: 3px solid #2585d8;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+}
+
+/* Projects */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card h3 {
+    color: #173b70;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #66758b;
+    margin-bottom: 15px;
+}
+
+.project-card span {
+    color: #2585d8;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Contact */
+.contact-section {
+    background-color: #eaf3ff;
+}
+
+.contact-description {
+    margin-bottom: 25px;
+    color: #66758b;
+}
+
+.contact-item {
+    margin: 15px auto;
+    font-size: 16px;
+}
+
+.contact-item a {
+    color: #2585d8;
+    text-decoration: none;
+    margin-left: 8px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #173b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 60px 8%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}
